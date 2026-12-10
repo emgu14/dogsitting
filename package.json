@@ -1,0 +1,17 @@
+{
+  "name": "dogsitting",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "dogsitting-backend",
+    "dogsitting-frontend"
+  ],
+  "scripts": {
+    "dev:backend": "cd dogsitting-backend && npm run dev",
+    "dev:frontend": "cd dogsitting-frontend && npm run dev",
+    "build:frontend": "cd dogsitting-frontend && npm run build",
+    "start:backend": "cd dogsitting-backend && npm start",
+    "test:backend": "cd dogsitting-backend && npm test"
+  },
+  "devDependencies": {}
+}
